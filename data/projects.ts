@@ -47,7 +47,7 @@ const projects: Project[] = [
     links: [
       { label: "Thesis Chapter", "href": "/dissertation-HyunwooKim.pdf#page=77" },
       { label: "Project website (TBA)", href: "#" },
-      { label: "Interactive demo (TBA)", href: "#" },
+      { label: "Interactive demo", href: "https://frameit-demo.hyunwoo.me" },
       // { label: "Paper (ACM DL)", href: "https://dl.acm.org/doi/10.1145/3640543.3645155" },
       // { label: "Project site", href: "https://datadive.kixlab.org" },
     ],
